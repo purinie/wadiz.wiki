@@ -1,0 +1,4 @@
+WADIZ WIKI DIRECTORY
+
+운영시간
+
